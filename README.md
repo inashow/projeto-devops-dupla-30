@@ -32,7 +32,7 @@ Tempos observados de recuperação: Arthur **0,747 s** e Luan **0,786 s**. Foram
 
 **Arthur Inácio da Silva — aluno A — inashow:** atualizei `.github/workflows/pages.yml` para testar antes de publicar e gerar `status.html`; conferi que o pacote já era público, sem alterar sua visibilidade; testei v1 e v2, executei o rollback operacional e reverti o commit da porta para publicar v3. Testei a v3 e preparei este README. A variação usada foi `NOME_DUPLA="dupla-30"`, `MENSAGEM="Seja bem vindo a matrix!"` e `PORTA=5030`.
 
-A completar pelo aluno B
+**Luan Baldessin Silva — aluno B — luanbaldessinsilva:** acrescentei ARG e ENV ao Dockerfile e criei `.github/workflows/publicar-imagem.yml`, corrigindo a formatação antes da publicação. Enviei a tag v1 e depois alterei a porta para 5031 no commit 8e01205, publicando v2 para simular a falha. No meu Codespace, testei as três versões, li os logs da porta errada, voltei operacionalmente para v1 e confirmei a correção da v3. Completei este parágrafo após atualizar o README do Arthur. A variação usada foi `NOME_DUPLA="dupla-30"`, `MENSAGEM="Seja bem vindo a matrix!"` e `PORTA=5030`.
 
 ## Comandos de execução
 
